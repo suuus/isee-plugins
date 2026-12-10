@@ -2,6 +2,24 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.0 - 2026-12-10
+
+### Added
+
+- Bundle ADRP 0.4.0 with
+  [Federated Intent on Microsoft 365 and Foundry](https://github.com/suuus/adrp/blob/main/docs/PLATFORMS.md):
+  - `adrp pull` imports registered SharePoint/OneDrive sources through Microsoft
+    Graph, with standing checks and conflict detection;
+  - `adrp discover` and the new `adrp-discover` skill classify Work IQ **or**
+    Microsoft 365 SharePoint MCP search hits; discovery never creates Intent;
+  - `adrp serve` (Foundry hosted-agent `/invocations` plus MCP `/mcp`) and
+    `adrp mcp` (stdio) let Copilot Studio, M365 Copilot, Foundry and GitHub
+    Copilot agents ask "may I?";
+  - meta-spine `ratification_policy`: Entra-verified ratifiers and groups, Key
+    Vault RS256 signatures over pinned keys, Purview labels via `adrp publish`.
+- Bundle ISEE 0.4.3: the permission hook allows the read-only
+  `adrp discover` and `adrp verify-signatures` without prompting.
+
 ## 0.5.1 - 2026-12-10
 
 ### Changed

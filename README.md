@@ -91,7 +91,15 @@ ADRP 0.3.0 adds optional
 so decision records from several authorities resolve under one registry and
 rule of law. Records without a governance block behave as before.
 
-ISEE CLI 0.4.2 removes an extra state-protection prompt for
+ADRP 0.4.0 connects that federation to
+[Microsoft 365 and Foundry](https://github.com/suuus/adrp/blob/main/docs/PLATFORMS.md):
+pull records from registered SharePoint libraries, discover them with Work IQ
+or the Microsoft 365 SharePoint MCP server, serve resolution to Foundry,
+Copilot Studio and M365 Copilot agents over MCP, and ratify with Entra,
+Key Vault and Purview.
+
+ISEE CLI 0.4.3 also lets the read-only `adrp discover` and
+`adrp verify-signatures` run without a prompt. ISEE CLI 0.4.2 removes an extra state-protection prompt for
 [recognized read-only Bash heredocs](https://github.com/suuus/isee/blob/main/docs/REGULAR_COPILOT.md#copilot-hook-prompts).
 Copilot's normal tool permissions and ISEE's autonomy checks still apply.
 
