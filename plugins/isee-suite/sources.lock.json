@@ -18,18 +18,18 @@
     },
     "isee": {
       "repository": "https://github.com/suuus/isee",
-      "commit": "419e0b61627398f712cb23087d1569b2ea0c4841",
-      "version": "0.1.0"
+      "commit": "63f2194d668ec0233d153b6a1252a27c00b0f9e7",
+      "version": "0.2.0"
     },
     "isee-advisor": {
       "repository": "https://github.com/suuus/isee-advisor",
-      "commit": "9869ecb9e1f027161537bc982bf6e3bf036712fc",
-      "version": "0.4.1"
+      "commit": "0cb4b97563d855fb863e8583c92c9838cc4069fb",
+      "version": "0.4.2"
     },
     "ape-context": {
       "repository": "https://github.com/suuus/ape-context",
-      "commit": "64688969e1c34d06bbfce9cce2f1d38046eec699",
-      "version": "0.1.0"
+      "commit": "ab6d605c7aa52c11c07c9894cea5f58d5d3e84b7",
+      "version": "0.1.1"
     }
   }
 }

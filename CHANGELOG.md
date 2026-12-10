@@ -2,7 +2,7 @@
 
 All notable changes to ISEE Plugins are documented here.
 
-## [Unreleased]
+## [0.3.0] - 2026-12-10
 
 ### Added
 

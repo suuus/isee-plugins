@@ -1,7 +1,7 @@
 {
   "name": "isee-advisor",
   "description": "ISEE framework advisor for GitHub Copilot. Assess your team's ISEE maturity, get contextual advice, and detect drift — built on the Agentile operating model by Suzanne Daniels.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "author": {
     "name": "Suzanne Daniels",
     "url": "https://agentile.org"
