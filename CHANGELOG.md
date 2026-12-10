@@ -2,6 +2,21 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.4.0 - 2026-12-10
+
+### Added
+
+- Bundle ratified Intent execution contracts and the opt-in staged Git hook
+  with ISEE CLI 0.4.0. Neither plugin setup nor repository init installs the
+  Git hook.
+
+### Changed
+
+- Bundle scoped Intent binding, reusable development Structure guidance, and
+  the single-command local checks workflow across ISEE, ASRP, Ape Context, and
+  ISEE Advisor.
+- Diagnose installed CLI versions that do not match the suite's source lock.
+
 ## [0.3.1] - 2026-12-10
 
 ### Changed

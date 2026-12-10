@@ -6,25 +6,25 @@
   },
   "metadata": {
     "description": "The complete ISEE plugin marketplace for GitHub Copilot CLI.",
-    "version": "0.3.1"
+    "version": "0.4.0"
   },
   "plugins": [
     {
       "name": "isee-suite",
       "description": "Install the complete ISEE operating system for Copilot: adoption, ADRP, ASRP, AERP, integration, and assessment.",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "source": "plugins/isee-suite"
     },
     {
       "name": "adrp",
       "description": "Record and resolve durable, human-ratified ISEE Intent.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "plugins/adrp"
     },
     {
       "name": "asrp",
       "description": "Record ISEE Structure and compile governed execution manifests.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "source": "plugins/asrp"
     },
     {
@@ -36,19 +36,19 @@
     {
       "name": "isee",
       "description": "Project ISEE governance into Copilot and orchestrate preflight and Evidence evaluation.",
-      "version": "0.2.1",
+      "version": "0.4.0",
       "source": "plugins/isee"
     },
     {
       "name": "isee-advisor",
       "description": "Assess ISEE maturity, protocol conformance, and drift.",
-      "version": "0.4.2",
+      "version": "0.4.3",
       "source": "plugins/isee-advisor"
     },
     {
       "name": "ape-context",
       "description": "Bootstrap ISEE adoption by discovering context, configuring tools, and orchestrating ADRP, ASRP, and AERP handoffs.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "source": "plugins/ape-context"
     }
   ]

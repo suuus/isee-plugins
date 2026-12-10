@@ -17,7 +17,7 @@ Score how well the team's constraints, guardrails, and trade-offs are codified �
 
 1. Scan files in [`references/rubric.md`](references/rubric.md) → *Scan targets*. Skip missing files.
 2. Detect signals per *Structure signals* in the rubric, including ownership, components, responsibilities, interfaces, boundaries, gates, and entry points.
-3. If ASRP records or execution manifests exist, inspect lifecycle, exact Intent bindings, artifact integrity, selected entry point, dependency closure, gates, and Evidence obligations. Use read-only `asrp validate`, `asrp verify`, or `asrp fingerprint` when installed.
+3. If ASRP records or execution manifests exist, inspect lifecycle, exact scoped Intent bindings, ratified execution-contract coverage, artifact integrity, selected entry point, dependency closure, gates, and Evidence obligations. Use read-only `asrp validate`, `asrp verify`, or `asrp fingerprint` when installed.
 4. Identify upstream structural inheritance: shared CI templates, org rulesets, remote agent packages.
 5. If signals are insufficient, use the `ask_user` template in the rubric.
 6. Score against user profile (Lightweight / Standard / Regulated). **Unknown ≠ Absent.**
@@ -29,7 +29,7 @@ Score how well the team's constraints, guardrails, and trade-offs are codified �
 - **Strong:** `.mcp.json` with scoped tools + CI with coverage threshold + Dependabot enabled → Present, High.
 - **Gap:** All MCP servers at `"tools": ["*"]` + no branch protection + no security scanning → Absent.
 - **Remote distribution:** Agent skills installed from a registry with policy enforcement → positive signal (centrally managed guardrails).
-- **Canonical Structure:** effective ASRP record exactly bound to ADRP Intent and compiled into a fingerprinted execution manifest → Present, High.
+- **Canonical Structure:** effective ASRP compiled into a fingerprinted manifest with exact scoped Intent, ratified control obligations mapped to selected gates and Evidence, and deliberate pins intact → Present, High. Do not require a Structure pin per Intent rule.
 
 ## Troubleshooting
 

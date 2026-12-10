@@ -52,7 +52,8 @@ When ADRP artifacts are present, assess:
 | Lifecycle | Record is effective for the assessed time and not revoked, expired, or superseded |
 | Authority | Decision owner, deciders/approvers, and ratification are explicit |
 | Autonomy | `proceed`, `always_ask`, and `never` boundaries are usable by agents |
-| Evidence expectation | Implementation or Evidence references state what would prove the decision worked |
+| Execution contract | Ratified obligations map to reusable ASRP gates and Evidence requirements; unresolved or missing mappings are surfaced |
+| Evidence expectation | Evidence requirements state what observations would support each mapped obligation; mapping is not proof of legal or regulatory compliance |
 | Integrity | Canonical fingerprint is present or reproducible |
 | Resolution | Scope resolution identifies the applicable record set without unresolved conflicts |
 
@@ -63,6 +64,13 @@ Classify ADRP conformance as:
 - **Absent** — no ADRP artifacts. This is not automatically an Intent maturity gap.
 - **Invalid** — artifacts claim ADRP conformance but fail schema, lifecycle, conflict, or integrity checks.
 - **Unknown** — deterministic validation could not be performed.
+
+For semantic coverage, compare the decision statement, context, consequences,
+and cited authoritative sources with the execution contract and selected
+controls. Flag plausible omissions or changed assumptions with citations and
+confidence. LLM review is advisory: it can surface candidate privacy/security
+risks, but cannot establish applicability, authorize work, or certify legal
+compliance. Route high-impact or uncertain findings to an accountable human.
 
 ## Intent levels
 

@@ -31,7 +31,7 @@ Read these files if they exist:
 - Strict compiler/linter settings (treating warnings as errors)
 - Agent guardrails in copilot-instructions.md ("do not merge", "do not deploy")
 - Explicit actors, ownership, components, responsibilities, interfaces, dependencies, and trust boundaries
-- Effective ASRP records with exact ADRP Intent bindings
+- Effective ASRP records; ordinary checks and entry points are reused as Intent evolves
 - Compiled execution manifest with selected entry point, dependency-expanded elements, required gates, and Evidence obligations
 
 ### ABSENT
@@ -58,7 +58,8 @@ When ASRP or execution-manifest artifacts are present, assess:
 |-------|-------------------|
 | Schema | `ape-structure-record/v1` and `isee-execution-manifest/v1`; read-only validation succeeds when available |
 | Lifecycle | Applicable Structure is effective and not revoked, expired, or superseded |
-| Intent binding | Each applicable ADRP record is referenced by exact decision ID and fingerprint |
+| Intent binding | The manifest carries exact scoped active ADRP bindings; explicit Structure pins still match |
+| Intent control coverage | Each active decision's ratified execution-contract obligations map to selected entry-point gates and linked Evidence requirements; missing, unresolved, or mismatched mappings are a gap |
 | Topology | Actors, elements, ownership, responsibilities, dependencies, interfaces, and boundaries are explicit |
 | Execution contract | Entry point, dependency closure, and required blocking/advisory gates are compiled |
 | Evidence contract | Evidence requirements identify type, subject, accepted result, artifact roles, and criteria where applicable |

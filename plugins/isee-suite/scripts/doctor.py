@@ -14,6 +14,8 @@ REPAIR = "python scripts/install_clis.py --repair"
 
 
 def main() -> None:
+    lock_path = Path(__file__).resolve().parents[1] / "sources.lock.json"
+    locks = json.loads(lock_path.read_text())["sources"]
     results = []
     healthy = True
     for tool in TOOLS:
@@ -38,6 +40,12 @@ def main() -> None:
         }
         if returncode == 0:
             result["version"] = output
+            expected = f"{tool} {locks[tool]['version']}"
+            result["matches_lock"] = output == expected
+            if not result["matches_lock"]:
+                healthy = False
+                result["expected_version"] = expected
+                result["hint"] = "sync the suite CLIs with python scripts/install_clis.py"
         else:
             healthy = False
             # A negative code or 134 usually means the venv's Python was removed by an upgrade.

@@ -17,7 +17,7 @@ Score how clearly the team's intent is expressed for humans and agents. Uses the
 
 1. Scan files in [`references/rubric.md`](references/rubric.md) → *Scan targets*. Skip missing files.
 2. Detect signals per *Intent signals* in the rubric.
-3. If ADRP records exist, inspect schema version, lifecycle/ratification, authority, autonomy, Evidence expectations, and fingerprints. Use read-only `adrp validate`, `adrp verify-set`, or `adrp fingerprint` when installed.
+3. If ADRP records exist, inspect schema version, lifecycle/ratification, authority, autonomy, execution contracts, Evidence expectations, and fingerprints. Use read-only `adrp validate`, `adrp verify-set`, or `adrp fingerprint` when installed. For a supplied proposed action or change plan, compare its affected surfaces and decision context with mapped control coverage; report likely semantic gaps as advisory findings, never as an authorization decision or compliance certification.
 4. Map the 5 intent levels; compute Breadth, Depth, Coherence.
 5. Follow the context chain. Fetch external refs with available tools. Unreachable → finding: *context chain broken at [citation]*. Never delegate fetching to the user.
 6. If signals are insufficient, use the `ask_user` template in the rubric.

@@ -50,7 +50,8 @@ that would load duplicate agent and skill names.
 
 Only `isee-suite` ships the ISEE Copilot hooks. They show the ISEE status at
 session start, auto-approve routine read-only ISEE commands and evidence
-writes, and ask for one `isee approve` instead of prompting on every tool call.
+writes. A standalone `isee run` handles declared local checks and Evidence;
+it stops for one `isee approve` only when the current plan requires it.
 If you install only `isee@isee`, run `isee init` in a repository to get the same
 hooks as `.github/hooks/isee.json`.
 
@@ -79,10 +80,23 @@ The installer:
 - links `adrp`, `asrp`, `aerp`, and `isee` into `~/.local/bin`;
 - refuses to replace unrelated existing commands;
 - rebuilds the venv when a Python upgrade has broken it (`--repair` forces
-  this). `doctor.py` reports such commands as installed but unhealthy.
+  this). `doctor.py` reports broken commands and flags versions that differ
+  from the suite's pins. Updating the plugin alone does not update the CLIs.
 
 While the CLIs are missing or broken, the ISEE hooks stay inactive and normal
 Copilot permission prompts apply.
+
+### Opt-in Git pre-commit checks
+
+The separate Git hook, **The Hook**, requires ISEE CLI 0.4.0 or later.
+Update both the marketplace plugin and its pinned CLIs to get the new workflow.
+With a CLI that supports `isee git-hook --help`, run `isee git-hook install`
+in each repository where you want staged checks. It uses a current authorized
+preflight, never grants approval, and does not replace existing hooks. Run
+`isee git-hook uninstall` to opt out, or call `isee git-hook check` from your
+existing hook manager. Neither plugin installation nor `isee init` enables it.
+Keep required PR checks; a local hook can be bypassed.
+See the [staged-check setup and limitations](https://github.com/suuus/isee/blob/main/docs/REGULAR_COPILOT.md#opt-in-to-the-hook).
 
 ## First repository
 
@@ -105,11 +119,23 @@ Implement the requested change.
 
 For the full workflow, use `/agent isee`.
 
+Prefer one confirmed `repository-development` entry point and reusable
+checks for ordinary work. Preflight binds active Intent for the recorded
+scope, so a new routine rule does not require a Structure edit. Keep exact
+Structure pins only for deliberate implementation dependencies.
+
+With execution contracts, ratified ADRP Intent names
+the reusable gate and Evidence obligations, and ASRP defines them. An
+authorized change within existing approvals does not need another approval.
+Resolve missing or unmatched control mappings in Intent or Structure before
+executing; approval cannot override them.
+
 ## Product boundaries
 
 - [ADRP](https://github.com/suuus/adrp) owns Intent.
 - [ASRP](https://github.com/suuus/asrp) owns Structure.
-- Execution stays external.
+- General work execution stays external; ISEE can run manifest-declared
+  local checks and capture verified Evidence in one command.
 - [AERP](https://github.com/suuus/aerp) owns Evidence.
 - [Ape Context](https://github.com/suuus/ape-context) discovers and assembles
   repository context, then orchestrates ADRP, ASRP, and AERP handoffs.
@@ -127,6 +153,11 @@ project. Maintainers update the bundle with:
 python scripts/sync_sources.py
 python scripts/validate.py
 ```
+
+Before publishing, maintainers can assemble a local plugin preview with
+`python scripts/sync_sources.py --preview-dir /path/to/new-preview`. It
+uses the source working trees and local CLIs without changing published
+locks or installing anything. The preview does not include the installer.
 
 The suite is a distribution layer. The profile schemas, CLIs, and normative
 documentation remain owned by their source repositories.

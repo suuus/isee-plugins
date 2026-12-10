@@ -24,6 +24,7 @@ Read these files if they exist:
 - Selected entry point is used and required blocking gates cannot be bypassed
 - Approval and gate outcomes are persisted (for example `.github/isee/approval.json` bound to the manifest fingerprint, action, and source fingerprints)
 - ISEE hooks enforce autonomy at tool-call time: `ALWAYS_ASK`/`UNRESOLVED` routes to a human, `NEVER` is denied, and approvals expire when Intent or Structure change
+- Declared local checks use the same governed entry point and capture verified Evidence without repeated developer prompts
 - CODEOWNERS routes work to Structure-defined owners
 - PR template that asks for context: "What problem does this solve?", "What trade-offs were made?"
 - Commit messages that carry intent, not just changes ("Fix auth timeout to meet SLA" vs "Fix bug")
