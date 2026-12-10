@@ -86,9 +86,9 @@ def main() -> None:
         raise ValueError("isee-suite is missing hooks.json")
     if load(ROOT / "hooks.json") != load(suite_hooks):
         raise ValueError("root hooks.json differs from the isee-suite hooks.json")
-    for event, entries in load(suite_hooks)["hooks"].items():
-        for entry in entries:
-            if "--plugin" not in entry.get("bash", "") or "exit 0" not in entry.get("bash", ""):
+    for event, hook_entries in load(suite_hooks)["hooks"].items():
+        for hook in hook_entries:
+            if "--plugin" not in hook.get("bash", "") or "exit 0" not in hook.get("bash", ""):
                 raise ValueError(f"hooks.json {event}: hook must run with --plugin and fail open")
     for name in components:
         if name != "isee-suite" and (ROOT / "plugins" / name / "hooks.json").exists():
