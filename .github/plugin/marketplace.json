@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "The complete ISEE plugin marketplace for GitHub Copilot CLI.",
-    "version": "0.3.0"
+    "version": "0.3.1"
   },
   "plugins": [
     {
       "name": "isee-suite",
       "description": "Install the complete ISEE operating system for Copilot: adoption, ADRP, ASRP, AERP, integration, and assessment.",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "source": "plugins/isee-suite"
     },
     {
@@ -36,7 +36,7 @@
     {
       "name": "isee",
       "description": "Project ISEE governance into Copilot and orchestrate preflight and Evidence evaluation.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "source": "plugins/isee"
     },
     {

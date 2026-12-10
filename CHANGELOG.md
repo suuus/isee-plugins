@@ -2,6 +2,13 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## [0.3.1] - 2026-12-10
+
+### Changed
+
+- Synced `isee` 0.2.1. Its hooks stop prompting on scenario run folders and
+  reads, and auto-approve safe chained governance commands.
+
 ## [0.3.0] - 2026-12-10
 
 ### Added
