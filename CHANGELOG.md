@@ -2,6 +2,15 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.4.1 - 2026-12-10
+
+### Fixed
+
+- Bundle ISEE CLI 0.4.1. The `permissionRequest` hook now reads Copilot CLI's
+  `toolInput` field, so governed ISEE calls, including the first preflight, are
+  approved in real sessions. Exact `--help` and `--version` calls of the ISEE
+  CLIs no longer prompt.
+
 ## 0.4.0 - 2026-12-10
 
 ### Added
