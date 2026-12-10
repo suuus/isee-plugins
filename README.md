@@ -86,6 +86,10 @@ The installer:
 While the CLIs are missing or broken, the ISEE hooks stay inactive and normal
 Copilot permission prompts apply.
 
+ISEE CLI 0.4.2 removes an extra state-protection prompt for
+[recognized read-only Bash heredocs](https://github.com/suuus/isee/blob/main/docs/REGULAR_COPILOT.md#copilot-hook-prompts).
+Copilot's normal tool permissions and ISEE's autonomy checks still apply.
+
 ### Opt-in Git pre-commit checks
 
 The separate Git hook, **The Hook**, requires ISEE CLI 0.4.0 or later.

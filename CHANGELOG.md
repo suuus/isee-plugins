@@ -2,6 +2,14 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.4.2 - 2026-12-10
+
+### Fixed
+
+- Bundle ISEE CLI 0.4.2 so recognized read-only Bash heredocs no longer
+  trigger the extra generated-state prompt. Normal permissions still apply.
+  Update the pinned CLIs as well as the plugin to get the fix.
+
 ## 0.4.1 - 2026-12-10
 
 ### Fixed

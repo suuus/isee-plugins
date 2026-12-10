@@ -1,7 +1,7 @@
 {
   "name": "isee-suite",
   "description": "Complete ISEE Copilot suite: context adoption, Intent, Structure, Execution, Evidence, and maturity assessment.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "author": {
     "name": "Suzanne Daniels",
     "url": "https://agentile.org"
