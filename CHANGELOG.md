@@ -2,6 +2,16 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.5.1 - 2026-12-10
+
+### Changed
+
+- Pin ADRP docs with
+  [Federated Intent diagrams](https://github.com/suuus/adrp/blob/main/docs/FEDERATION.md):
+  hierarchy of authorities, federated import, resolution pipeline,
+  topic-control decision tree, exclusive vs floor, and the challenge to
+  precedent flow. No CLI changes; ADRP stays at 0.3.0.
+
 ## 0.5.0 - 2026-12-10
 
 ### Added
