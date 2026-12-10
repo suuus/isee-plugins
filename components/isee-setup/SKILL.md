@@ -19,14 +19,25 @@ Use the installed suite for Copilot guidance immediately. The deterministic
 1. Resolve paths relative to this `SKILL.md` and run
    `python scripts/doctor.py`, or check each command with `adrp --version`,
    `asrp --version`, `aerp --version`, and `isee --version`.
-2. If tools are missing, explain that installation changes the user's machine
-   and request explicit approval.
+2. If tools are missing or reported as installed but unhealthy (often after a
+   Python upgrade removed the interpreter behind the private venv), explain
+   that installation changes the user's machine and request explicit approval.
 3. After approval, run the skill-local `python scripts/install_clis.py`. It
    creates a private virtual environment under `~/.local/share/isee` and links
    commands into `~/.local/bin` without replacing unrelated existing commands.
+   It rebuilds a venv that no longer runs; `--repair` forces a rebuild.
 4. Run the doctor again.
 5. For a repository, use `isee init`, then explain the generated files before
-   running any preflight.
+   running any preflight. `isee init` also writes `.github/hooks/isee.json`,
+   which takes effect once the folder is trusted.
+
+## Hooks
+
+The suite ships Copilot hooks that inject the ISEE status at session start,
+auto-approve routine read-only ISEE commands and evidence writes, and route
+`ALWAYS_ASK`/`UNRESOLVED` work to a single `isee approve`. They call the `isee`
+CLI. When it is missing or broken, the hooks stay inactive and Copilot's
+normal permission prompts apply, so fixing the CLI restores the smoother flow.
 
 ## Boundaries
 

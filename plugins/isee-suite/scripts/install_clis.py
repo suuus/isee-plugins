@@ -15,6 +15,14 @@ from pathlib import Path
 TOOLS = ("adrp", "asrp", "aerp", "isee")
 
 
+def venv_works(venv_dir: Path) -> bool:
+    python = venv_dir / ("Scripts" if os.name == "nt" else "bin") / "python"
+    try:
+        return subprocess.run([str(python), "-c", "pass"], capture_output=True, check=False).returncode == 0
+    except OSError:
+        return False
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -28,6 +36,11 @@ def main() -> None:
         default=Path.home() / ".local" / "bin",
     )
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument(
+        "--repair",
+        action="store_true",
+        help="Rebuild the private virtual environment, e.g. after a Python upgrade broke it",
+    )
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parents[1]
@@ -55,7 +68,8 @@ def main() -> None:
         return
 
     args.prefix.mkdir(parents=True, exist_ok=True)
-    venv.EnvBuilder(with_pip=True, upgrade_deps=True).create(venv_dir)
+    rebuild = args.repair or (venv_dir.exists() and not venv_works(venv_dir))
+    venv.EnvBuilder(with_pip=True, upgrade_deps=True, clear=rebuild).create(venv_dir)
     for command in commands:
         subprocess.run(command, check=True)
 

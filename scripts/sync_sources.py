@@ -19,6 +19,9 @@ def run(repo: Path, *args: str) -> str:
     ).strip()
 
 
+IGNORED_UNTRACKED = {"?? .DS_Store", "?? docs/examples/ADR-TOOLING-TEST.v1.json"}
+
+
 def copy_tree(source: Path, target: Path) -> None:
     if target.exists():
         shutil.rmtree(target)
@@ -49,16 +52,13 @@ def main() -> None:
         source = (args.sources_root / project).resolve()
         if not (source / ".git").exists():
             raise SystemExit(f"missing source repository: {source}")
-        if run(source, "status", "--porcelain"):
-            if project != "adrp":
-                raise SystemExit(f"source repository is dirty: {source}")
-            unexpected = [
-                line
-                for line in run(source, "status", "--porcelain").splitlines()
-                if line != "?? docs/examples/ADR-TOOLING-TEST.v1.json"
-            ]
-            if unexpected:
-                raise SystemExit(f"source repository is dirty: {source}")
+        unexpected = [
+            line
+            for line in run(source, "status", "--porcelain").splitlines()
+            if line not in IGNORED_UNTRACKED and not line.endswith("/.DS_Store")
+        ]
+        if unexpected:
+            raise SystemExit(f"source repository is dirty: {source}")
 
         target = plugins / project
         target.mkdir(parents=True, exist_ok=True)
@@ -86,6 +86,12 @@ def main() -> None:
         for skill in (source / "skills").iterdir():
             if skill.is_dir():
                 copy_tree(skill, suite_skills / skill.name)
+
+    # Hooks ship once, in the suite (and the root direct-install manifest), so installing
+    # several ISEE plugins never runs the same governance hook twice.
+    hooks = (args.sources_root / "isee" / "hooks.json").resolve()
+    for target in (suite / "hooks.json", root / "hooks.json"):
+        shutil.copy2(hooks, target)
 
     setup_source = root / "components" / "isee-setup"
     copy_tree(setup_source, suite_skills / "isee-setup")

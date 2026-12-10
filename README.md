@@ -48,6 +48,12 @@ copilot plugin install ape-context@isee
 Do not install `isee-suite` together with its individual component plugins;
 that would load duplicate agent and skill names.
 
+Only `isee-suite` ships the ISEE Copilot hooks. They show the ISEE status at
+session start, auto-approve routine read-only ISEE commands and evidence
+writes, and ask for one `isee approve` instead of prompting on every tool call.
+If you install only `isee@isee`, run `isee init` in a repository to get the same
+hooks as `.github/hooks/isee.json`.
+
 Direct installation with `copilot plugin install suuus/isee-plugins` is
 currently supported by Copilot CLI, but direct repository installs are
 deprecated. The marketplace route above is the durable installation path.
@@ -71,7 +77,12 @@ The installer:
 - uses the exact published commits in `sources.lock.json`;
 - creates `~/.local/share/isee/venv`;
 - links `adrp`, `asrp`, `aerp`, and `isee` into `~/.local/bin`;
-- refuses to replace unrelated existing commands.
+- refuses to replace unrelated existing commands;
+- rebuilds the venv when a Python upgrade has broken it (`--repair` forces
+  this). `doctor.py` reports such commands as installed but unhealthy.
+
+While the CLIs are missing or broken, the ISEE hooks stay inactive and normal
+Copilot permission prompts apply.
 
 ## First repository
 
@@ -80,6 +91,7 @@ After the CLIs are available:
 ```bash
 isee init
 isee doctor
+isee status --summary
 ```
 
 For regular Copilot:

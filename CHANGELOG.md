@@ -2,6 +2,24 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## [Unreleased]
+
+### Added
+
+- `isee-suite` ships the ISEE Copilot hooks (`hooks.json`), copied from the
+  `isee` source. These are session-start status, read-only auto-approval,
+  `isee approve`, and stale-preflight detection. Only the suite ships them,
+  so decisions are never duplicated.
+- `install_clis.py --repair`. The installer also rebuilds a private venv that a
+  Python upgrade has broken.
+
+### Changed
+
+- `doctor.py` reports CLIs that are installed but cannot run, with a repair
+  hint.
+- The source sync ignores stray untracked `.DS_Store` files.
+- Synced the `isee`, `ape-context`, and `isee-advisor` changes.
+
 ## [0.2.0] - 2026-10-02
 
 ### Added

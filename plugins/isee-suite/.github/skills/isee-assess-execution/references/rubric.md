@@ -6,14 +6,15 @@ This module is loaded on-demand by `SKILL.md` when assessing the Execution layer
 
 Read these files if they exist:
 
-1. `.github/isee/execution-manifest.json`, `.github/isee/preflight.json` — approved execution contract and preflight outcome
-2. Workflow run metadata, deployment records, approvals, logs, or agent outputs — did execution consume the contract?
-3. `.github/workflows/*.yml`, pipeline definitions, runbooks — selected entry points and required gates
-4. `.github/pull_request_template.md` — does it carry Intent, manifest, work item, trade-off, and Evidence context?
-5. `.github/agents/*.agent.md`, `.github/skills/*/SKILL.md` — do executors accept scoped responsibilities and immutable context?
-6. `.github/copilot-instructions.md` — workflow sections, cross-tool chains, execution guidance
-7. Recent commit messages and PR titles — do they retain upstream work and decision references?
-8. `CODEOWNERS` or `.github/CODEOWNERS` — does execution route review to Structure-defined owners?
+1. `.github/isee/execution-manifest.json`, `.github/isee/preflight.json`, `.github/isee/approval.json` — approved execution contract, preflight outcome with source fingerprints, and the recorded `isee approve` approval
+2. `.github/hooks/*.json` (and installed `isee-suite` plugin hooks) — whether ISEE `preToolUse`/`permissionRequest` hooks enforce autonomy outcomes at tool-call time
+3. Workflow run metadata, deployment records, approvals, logs, or agent outputs — did execution consume the contract?
+4. `.github/workflows/*.yml`, pipeline definitions, runbooks — selected entry points and required gates
+5. `.github/pull_request_template.md` — does it carry Intent, manifest, work item, trade-off, and Evidence context?
+6. `.github/agents/*.agent.md`, `.github/skills/*/SKILL.md` — do executors accept scoped responsibilities and immutable context?
+7. `.github/copilot-instructions.md` — workflow sections, cross-tool chains, execution guidance
+8. Recent commit messages and PR titles — do they retain upstream work and decision references?
+9. `CODEOWNERS` or `.github/CODEOWNERS` — does execution route review to Structure-defined owners?
 
 ## Execution signals
 
@@ -21,7 +22,8 @@ Read these files if they exist:
 - Execution consumes an immutable `isee-execution-manifest/v1` contract
 - Manifest, ADRP Intent, and ASRP Structure fingerprints are retained in run/deployment metadata
 - Selected entry point is used and required blocking gates cannot be bypassed
-- Approval and gate outcomes are persisted
+- Approval and gate outcomes are persisted (for example `.github/isee/approval.json` bound to the manifest fingerprint, action, and source fingerprints)
+- ISEE hooks enforce autonomy at tool-call time: `ALWAYS_ASK`/`UNRESOLVED` routes to a human, `NEVER` is denied, and approvals expire when Intent or Structure change
 - CODEOWNERS routes work to Structure-defined owners
 - PR template that asks for context: "What problem does this solve?", "What trade-offs were made?"
 - Commit messages that carry intent, not just changes ("Fix auth timeout to meet SLA" vs "Fix bug")
@@ -35,6 +37,7 @@ Read these files if they exist:
 - Run artifacts cannot identify which Intent, Structure, or manifest governed the action
 - Manifest bindings are copied incorrectly or mutate during execution
 - No approval/gate result is retained for consequential work
+- A preflight is reported as `STALE` (sources or manifest changed) yet work continues on it
 - No CODEOWNERS or routing contradicts Structure-defined ownership
 - PR template with only a checklist (no context fields)
 - Commit messages that describe only mechanical changes
@@ -58,7 +61,8 @@ Execution has no separate durable profile in the stack. Assess whether external 
 | Binding retention | Exact ADRP and ASRP IDs/fingerprints survive into execution and Evidence |
 | Entry point | The selected manifest entry point initiated the work |
 | Gate enforcement | Required blocking gates ran before consequential action; advisory gates are visible |
-| Approval | Required human or policy approval is durable and attributable |
+| Approval | Required human or policy approval is durable and attributable, and bound to the exact plan it approved |
+| Runtime enforcement | Autonomy outcomes are enforced at tool-call time (for example ISEE hooks), not only by agent instructions |
 | Outcome handoff | Execution emits or references AERP Evidence rather than success-shaped prose |
 
 Classify execution conformance as **Exact**, **Reference**, **Absent**, **Invalid**, or **Unknown**. A repository may have healthy informal Execution without using manifests.

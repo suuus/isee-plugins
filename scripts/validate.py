@@ -81,6 +81,19 @@ def main() -> None:
         if not (setup / relative).is_file():
             raise ValueError(f"isee-setup missing resource: {relative}")
 
+    suite_hooks = ROOT / "plugins" / "isee-suite" / "hooks.json"
+    if not suite_hooks.is_file():
+        raise ValueError("isee-suite is missing hooks.json")
+    if load(ROOT / "hooks.json") != load(suite_hooks):
+        raise ValueError("root hooks.json differs from the isee-suite hooks.json")
+    for event, entries in load(suite_hooks)["hooks"].items():
+        for entry in entries:
+            if "--plugin" not in entry.get("bash", "") or "exit 0" not in entry.get("bash", ""):
+                raise ValueError(f"hooks.json {event}: hook must run with --plugin and fail open")
+    for name in components:
+        if name != "isee-suite" and (ROOT / "plugins" / name / "hooks.json").exists():
+            raise ValueError(f"{name}: only isee-suite may ship hooks, to avoid duplicate decisions")
+
     locks = load(ROOT / "sources.lock.json")["sources"]
     for project, lock in locks.items():
         if not re.fullmatch(r"[0-9a-f]{40}", lock["commit"]):
