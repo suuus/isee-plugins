@@ -86,6 +86,11 @@ The installer:
 While the CLIs are missing or broken, the ISEE hooks stay inactive and normal
 Copilot permission prompts apply.
 
+ADRP 0.3.0 adds optional
+[Federated Intent](https://github.com/suuus/adrp/blob/main/docs/FEDERATION.md),
+so decision records from several authorities resolve under one registry and
+rule of law. Records without a governance block behave as before.
+
 ISEE CLI 0.4.2 removes an extra state-protection prompt for
 [recognized read-only Bash heredocs](https://github.com/suuus/isee/blob/main/docs/REGULAR_COPILOT.md#copilot-hook-prompts).
 Copilot's normal tool permissions and ISEE's autonomy checks still apply.

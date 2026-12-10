@@ -2,6 +2,21 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.5.0 - 2026-12-10
+
+### Added
+
+- Bundle ADRP 0.3.0 with
+  [Federated Intent](https://github.com/suuus/adrp/blob/main/docs/FEDERATION.md):
+  records from several authorities (business, security, legal, regulators)
+  resolve under one rule of law. A meta-spine registry enumerates topic owners
+  and their sources. The enterprise chooses `exclusive` or `floor` for
+  trespass. Untraceable records lose standing, and unresolved conflicts of laws
+  escalate `PROCEED` to `ALWAYS_ASK`. Governed records need a ratifier from
+  another domain and an expiry date.
+- AERP and Ape Context docs describe challenges as Evidence and route governed
+  imports and ratifications. Update the pinned CLIs to get ADRP 0.3.0.
+
 ## 0.4.2 - 2026-12-10
 
 ### Fixed
