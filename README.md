@@ -107,7 +107,11 @@ one.
 The ADRP repository also ships a
 [Microsoft 365 Copilot agent](https://github.com/suuus/adrp/tree/main/deploy/m365-agent)
 that calls `adrp serve` over MCP, so people ask "may I?" in Microsoft 365 Copilot
-and get the same answer as the agents in Foundry and GitHub Copilot.
+and get the same answer as the agents in Foundry and GitHub Copilot. Through the
+Agent 365 Tooling Gateway, `adrp serve` can also be registered as a
+bring-your-own MCP server, so admins approve or block it in the Microsoft 365
+admin center and Defender logs every call from Copilot Studio, VS Code, Claude
+Code and GitHub Copilot CLI.
 
 ISEE CLI 0.4.3 also lets the read-only `adrp discover` and
 `adrp verify-signatures` run without a prompt. ISEE CLI 0.4.2 removes an extra state-protection prompt for
