@@ -2,6 +2,22 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.2 - 2026-12-11
+
+### Added
+
+- Bundle ADRP 0.4.2:
+  - a [reference architecture](https://github.com/suuus/adrp/blob/main/docs/REFERENCE_ARCHITECTURE.md)
+    from Microsoft 365 to GitHub Copilot, and `deploy/azure`, which deploys
+    `adrp serve` to Azure Container Apps with one `azd up` and hands its URL
+    and key to the Microsoft 365 Copilot agent;
+  - evidence of what happened after an answer: answer IDs and record
+    fingerprints, the `adrp.guard` guard and `adrp guard` command, the
+    `adrp_report` tool and `adrp reconcile` against target audit logs;
+  - the Microsoft 365 Copilot agent in `deploy/m365-agent`, cross-tenant pulls
+    for Foundry and Container Apps, and registration with the Agent 365
+    Tooling Gateway.
+
 ## 0.6.1 - 2026-12-11
 
 ### Changed

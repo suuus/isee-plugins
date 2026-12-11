@@ -113,6 +113,13 @@ bring-your-own MCP server, so admins approve or block it in the Microsoft 365
 admin center and Defender logs every call from Copilot Studio, VS Code, Claude
 Code and GitHub Copilot CLI.
 
+ADRP 0.4.2 adds a
+[reference architecture](https://github.com/suuus/adrp/blob/main/docs/REFERENCE_ARCHITECTURE.md)
+from Microsoft 365 to GitHub Copilot, a one-command `azd up` deployment of
+`adrp serve` to Azure Container Apps, and evidence of whether each answer was
+honoured: a guard for code agents, `adrp_report` for declarative agents and
+`adrp reconcile` against the target system's audit log.
+
 ISEE CLI 0.4.3 also lets the read-only `adrp discover` and
 `adrp verify-signatures` run without a prompt. ISEE CLI 0.4.2 removes an extra state-protection prompt for
 [recognized read-only Bash heredocs](https://github.com/suuus/isee/blob/main/docs/REGULAR_COPILOT.md#copilot-hook-prompts).
