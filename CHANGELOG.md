@@ -2,6 +2,20 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.1 - 2026-12-11
+
+### Changed
+
+- Bundle ADRP 0.4.1, tested against a real Microsoft 365 tenant:
+  - `adrp pull` rejects governed SharePoint records that lack the registry's
+    Purview `record_label`;
+  - the `adrp serve` container builds without a package index;
+  - `adrp serve` closes the connection after early errors, `adrp publish`
+    reports the uploaded URL when labelling fails, and a SharePoint 403 with an
+    Azure CLI token explains the missing scopes;
+  - the `adrp-discover` skill falls back to the SharePoint MCP server when Work
+    IQ has no tenant billing policy.
+
 ## 0.6.0 - 2026-12-10
 
 ### Added

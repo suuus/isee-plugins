@@ -98,6 +98,12 @@ or the Microsoft 365 SharePoint MCP server, serve resolution to Foundry,
 Copilot Studio and M365 Copilot agents over MCP, and ratify with Entra,
 Key Vault and Purview.
 
+ADRP 0.4.1 has been run against a real Microsoft 365 tenant. `adrp pull` now
+refuses governed records that lack the registry's Purview record label, and the
+`adrp serve` container builds without a package index. Work IQ discovery needs
+a tenant pay-as-you-go billing policy; the SharePoint MCP server works without
+one.
+
 ISEE CLI 0.4.3 also lets the read-only `adrp discover` and
 `adrp verify-signatures` run without a prompt. ISEE CLI 0.4.2 removes an extra state-protection prompt for
 [recognized read-only Bash heredocs](https://github.com/suuus/isee/blob/main/docs/REGULAR_COPILOT.md#copilot-hook-prompts).
