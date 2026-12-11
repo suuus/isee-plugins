@@ -2,6 +2,14 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.4 - 2026-12-11
+
+### Added
+
+- Bundle ADRP 0.4.4: AuthZEN route maps for API gateway enforcement points,
+  plus runnable samples with a real Agent Control Specification host and with
+  Envoy and the OpenID AuthZEN interop enforcement point.
+
 ## 0.6.3 - 2026-12-11
 
 ### Added

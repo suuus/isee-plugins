@@ -124,6 +124,9 @@ ADRP 0.4.3 puts the same answer behind the policy engines you already run: an
 OpenID AuthZEN 1.0 decision point, and Agent Control Specification policies
 compiled from ratified Intent
 ([guide](https://github.com/suuus/adrp/blob/main/docs/POLICY_ENGINES.md)).
+ADRP 0.4.4 adds route maps for API gateways and runnable samples: a real ACS
+agent host, and Envoy with the AuthZEN working group's interop enforcement
+point, both against a deployed service.
 
 ISEE CLI 0.4.3 also lets the read-only `adrp discover` and
 `adrp verify-signatures` run without a prompt. ISEE CLI 0.4.2 removes an extra state-protection prompt for

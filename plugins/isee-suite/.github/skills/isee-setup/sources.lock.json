@@ -3,8 +3,8 @@
   "sources": {
     "adrp": {
       "repository": "https://github.com/suuus/adrp",
-      "commit": "f652445d4611affa93474c37c678b9a5a61ae8d2",
-      "version": "0.4.3"
+      "commit": "d9a9aa728f188fb96b68c2086bc2d15e2733c08a",
+      "version": "0.4.4"
     },
     "asrp": {
       "repository": "https://github.com/suuus/asrp",
