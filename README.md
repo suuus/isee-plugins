@@ -104,6 +104,11 @@ refuses governed records that lack the registry's Purview record label, and the
 a tenant pay-as-you-go billing policy; the SharePoint MCP server works without
 one.
 
+The ADRP repository also ships a
+[Microsoft 365 Copilot agent](https://github.com/suuus/adrp/tree/main/deploy/m365-agent)
+that calls `adrp serve` over MCP, so people ask "may I?" in Microsoft 365 Copilot
+and get the same answer as the agents in Foundry and GitHub Copilot.
+
 ISEE CLI 0.4.3 also lets the read-only `adrp discover` and
 `adrp verify-signatures` run without a prompt. ISEE CLI 0.4.2 removes an extra state-protection prompt for
 [recognized read-only Bash heredocs](https://github.com/suuus/isee/blob/main/docs/REGULAR_COPILOT.md#copilot-hook-prompts).
