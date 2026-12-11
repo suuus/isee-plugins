@@ -2,6 +2,15 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.3 - 2026-12-11
+
+### Added
+
+- Bundle ADRP 0.4.3: `adrp serve` answers as an OpenID AuthZEN 1.0 decision
+  point, and `adrp acs` / `serve --acs-policies` compile ratified Intent into
+  Agent Control Specification manifests and Rego for agent hosts
+  ([guide](https://github.com/suuus/adrp/blob/main/docs/POLICY_ENGINES.md)).
+
 ## 0.6.2 - 2026-12-11
 
 ### Added

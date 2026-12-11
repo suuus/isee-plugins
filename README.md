@@ -120,6 +120,11 @@ from Microsoft 365 to GitHub Copilot, a one-command `azd up` deployment of
 honoured: a guard for code agents, `adrp_report` for declarative agents and
 `adrp reconcile` against the target system's audit log.
 
+ADRP 0.4.3 puts the same answer behind the policy engines you already run: an
+OpenID AuthZEN 1.0 decision point, and Agent Control Specification policies
+compiled from ratified Intent
+([guide](https://github.com/suuus/adrp/blob/main/docs/POLICY_ENGINES.md)).
+
 ISEE CLI 0.4.3 also lets the read-only `adrp discover` and
 `adrp verify-signatures` run without a prompt. ISEE CLI 0.4.2 removes an extra state-protection prompt for
 [recognized read-only Bash heredocs](https://github.com/suuus/isee/blob/main/docs/REGULAR_COPILOT.md#copilot-hook-prompts).
