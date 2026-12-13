@@ -6,25 +6,25 @@
   },
   "metadata": {
     "description": "The complete ISEE plugin marketplace for GitHub Copilot CLI.",
-    "version": "0.6.6"
+    "version": "0.6.7"
   },
   "plugins": [
     {
       "name": "isee-suite",
       "description": "Install the complete ISEE operating system for Copilot: adoption, ADRP, ASRP, AERP, integration, and assessment.",
-      "version": "0.6.6",
+      "version": "0.6.7",
       "source": "plugins/isee-suite"
     },
     {
       "name": "adrp",
       "description": "Record and resolve durable, human-ratified ISEE Intent.",
-      "version": "0.4.4",
+      "version": "0.4.5",
       "source": "plugins/adrp"
     },
     {
       "name": "asrp",
       "description": "Record ISEE Structure and compile governed execution manifests.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "source": "plugins/asrp"
     },
     {
@@ -36,7 +36,7 @@
     {
       "name": "isee",
       "description": "Project ISEE governance into Copilot and orchestrate preflight and Evidence evaluation.",
-      "version": "0.4.5",
+      "version": "0.4.6",
       "source": "plugins/isee"
     },
     {

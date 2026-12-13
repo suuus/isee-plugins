@@ -2,6 +2,20 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.7 - 2026-12-13
+
+### Added
+
+- Bundle ADRP 0.4.5: `adrp new` scaffolds a draft decision record into
+  `.github/decision-drafts/<ID>.json`, so agents no longer have to work out
+  the record format by reading package source.
+- Bundle ASRP 0.2.1: `asrp new` scaffolds a draft Structure with a pinned gate
+  wrapper, and `asrp activate` makes a reviewed draft effective.
+- Bundle ISEE 0.4.6: the permission hook approves both scaffolds without a
+  prompt when they write a new draft into the draft folders. Ratification and
+  activation still prompt. The `isee` agent uses the scaffolds and leaves
+  ratification and activation to the human.
+
 ## 0.6.6 - 2026-12-13
 
 ### Fixed
