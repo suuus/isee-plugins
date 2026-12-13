@@ -2,6 +2,14 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.6 - 2026-12-13
+
+### Fixed
+
+- Bundle ISEE 0.4.5: a new repository is told to record its first decisions
+  before running a preflight, and agents no longer try to read generated
+  context that does not exist yet.
+
 ## 0.6.5 - 2026-12-13
 
 ### Added
