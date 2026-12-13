@@ -2,6 +2,15 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.12 - 2026-12-13
+
+### Fixed
+
+- Bundle ISEE 0.4.8: the `preToolUse` hook never blocks read-only and planning
+  tools, so a NEVER left from an earlier preflight no longer stops the agent
+  loading its planning skill, and waiting for approval no longer prompts on
+  every file view.
+
 ## 0.6.11 - 2026-12-13
 
 ### Fixed
