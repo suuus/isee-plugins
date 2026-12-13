@@ -2,6 +2,15 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.9 - 2026-12-13
+
+### Changed
+
+- Bundle ADRP 0.4.6: `adrp ratify --help` explains that
+  `--context-fingerprint` is the draft's fingerprint. In a rehearsal, the
+  `isee` agent drafted a decision and a Structure with no permission prompts
+  in under a minute.
+
 ## 0.6.8 - 2026-12-13
 
 ### Changed
