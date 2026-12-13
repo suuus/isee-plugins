@@ -2,6 +2,15 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.13 - 2026-12-13
+
+### Security
+
+- Bundle ISEE 0.4.9: a paraphrase of a forbidden action, such as "disable MFA"
+  for a recorded NEVER "Disable multi-factor authentication for a customer
+  account", is now blocked like NEVER and can no longer be approved by a
+  human by accident.
+
 ## 0.6.12 - 2026-12-13
 
 ### Fixed
