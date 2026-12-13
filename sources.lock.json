@@ -13,13 +13,13 @@
     },
     "aerp": {
       "repository": "https://github.com/suuus/aerp",
-      "commit": "d507da7fd7f00ef928fa2dfef692de82b4c1cee2",
-      "version": "0.1.0"
+      "commit": "a022b0c42077e9ad348418562af3cf885b06d82a",
+      "version": "0.1.1"
     },
     "isee": {
       "repository": "https://github.com/suuus/isee",
-      "commit": "f1c6532f5623a74f8a4ce131744d1932346c0d62",
-      "version": "0.4.9"
+      "commit": "e2b3444597ab85b43d4f0b698c9169d4a67a1131",
+      "version": "0.4.10"
     },
     "isee-advisor": {
       "repository": "https://github.com/suuus/isee-advisor",

@@ -2,6 +2,14 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.14 - 2026-12-13
+
+### Security
+
+- Bundle ISEE 0.4.10 and AERP 0.1.1: `isee evaluate` rejects Evidence whose
+  referenced artifacts changed after they were recorded, and `aerp verify`
+  always prints which artifact no longer matches.
+
 ## 0.6.13 - 2026-12-13
 
 ### Security
