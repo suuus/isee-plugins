@@ -2,6 +2,12 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.16 - 2026-12-13
+
+### Fixed
+
+- Bundle ISEE 0.4.12: the context-check summary omits missing line numbers.
+
 ## 0.6.15 - 2026-12-13
 
 ### Changed
