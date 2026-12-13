@@ -2,6 +2,17 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.5 - 2026-12-13
+
+### Added
+
+- Bundle ISEE 0.4.4: `isee context-check` compares agent instruction files
+  with ADRP decision records and reports retired decisions, outdated versions,
+  NEVER actions named without a prohibition, and a stale generated context.
+  Preflight and the session status report its findings, and `--evidence`
+  records the result as AERP Evidence.
+- Document the measured token cost of the suite.
+
 ## 0.6.4 - 2026-12-11
 
 ### Added

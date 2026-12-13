@@ -177,6 +177,11 @@ authorized change within existing approvals does not need another approval.
 Resolve missing or unmatched control mappings in Intent or Structure before
 executing; approval cannot override them.
 
+To check that `AGENTS.md`, Copilot instructions, agents, prompts and skills
+don't contradict the decision records, run `isee context-check --summary`. It
+reports references to retired decisions or older versions, and lines that name
+a NEVER action without prohibiting it. It reads files only and needs no model.
+
 ## Product boundaries
 
 - [ADRP](https://github.com/suuus/adrp) owns Intent.
