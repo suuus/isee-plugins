@@ -2,6 +2,13 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.17 - 2026-12-13
+
+### Fixed
+
+- Bundle ISEE 0.4.13: an action recorded word for word, such as an ALWAYS_ASK
+  "Reset a customer's MFA factors", is no longer blocked as a near NEVER.
+
 ## 0.6.16 - 2026-12-13
 
 ### Fixed
