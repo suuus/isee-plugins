@@ -2,6 +2,19 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.18 - 2026-12-13
+
+### Fixed
+
+- **Security:** bundle ADRP 0.4.9. PROCEED now needs the whole action; an
+  action that only contains permitted wording ("…, then delete the customer
+  account") is UNRESOLVED instead of PROCEED.
+
+### Added
+
+- `adrp new --revises` drafts the next version of a decision (ADRP 0.4.9), and
+  the ISEE 0.4.14 hook allows it into the draft folder without a prompt.
+
 ## 0.6.17 - 2026-12-13
 
 ### Fixed
