@@ -8,8 +8,8 @@
     },
     "asrp": {
       "repository": "https://github.com/suuus/asrp",
-      "commit": "1148336b29723594ab9d6ff80e5b76e55e1140b1",
-      "version": "0.2.1"
+      "commit": "9cd1069c4fe4466aceed63fdf41e8400a7d09163",
+      "version": "0.2.2"
     },
     "aerp": {
       "repository": "https://github.com/suuus/aerp",
@@ -18,8 +18,8 @@
     },
     "isee": {
       "repository": "https://github.com/suuus/isee",
-      "commit": "0132d5b152d2142ab5918dbc45f9903963b9c6c6",
-      "version": "0.4.6"
+      "commit": "bd8b09ac0361f096393168e2c8a820ed0a7a69db",
+      "version": "0.4.7"
     },
     "isee-advisor": {
       "repository": "https://github.com/suuus/isee-advisor",

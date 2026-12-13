@@ -2,6 +2,16 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.8 - 2026-12-13
+
+### Changed
+
+- Bundle ISEE 0.4.7 and ASRP 0.2.2. In a rehearsal, drafting a team's first
+  decision and Structure dropped from 21 permission prompts and about four
+  minutes to two prompts in about a minute. ASRP record commands now accept
+  `--target`, the hook allows reads of the draft folders, and the `isee` agent
+  reads files with its view tool.
+
 ## 0.6.7 - 2026-12-13
 
 ### Added
