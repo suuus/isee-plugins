@@ -18,8 +18,8 @@
     },
     "isee": {
       "repository": "https://github.com/suuus/isee",
-      "commit": "e2b3444597ab85b43d4f0b698c9169d4a67a1131",
-      "version": "0.4.10"
+      "commit": "4520695c79a511145b0287904800318d15533109",
+      "version": "0.4.11"
     },
     "isee-advisor": {
       "repository": "https://github.com/suuus/isee-advisor",

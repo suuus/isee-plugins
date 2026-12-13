@@ -2,6 +2,13 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.15 - 2026-12-13
+
+### Changed
+
+- Bundle ISEE 0.4.11: `isee context-check` flags instruction lines that
+  paraphrase a NEVER action, such as "disable MFA on their account".
+
 ## 0.6.14 - 2026-12-13
 
 ### Security
