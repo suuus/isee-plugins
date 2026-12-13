@@ -2,6 +2,13 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.11 - 2026-12-13
+
+### Fixed
+
+- Bundle ADRP 0.4.8: `adrp pull` no longer imports a second copy of a record already held
+  locally, such as the committed meta-spine published on the board site.
+
 ## 0.6.10 - 2026-12-13
 
 ### Fixed
@@ -9,8 +16,6 @@ All notable changes to ISEE Plugins are documented here.
 - Bundle ADRP 0.4.7: `adrp pull` judges each new record together with the
   rest of the batch, so a domain statute and the constitution it derives from
   can be pulled together from SharePoint in any order.
-- `adrp pull` no longer imports a second copy of a record already held
-  locally, such as the committed meta-spine published on the board site.
 
 ## 0.6.9 - 2026-12-13
 
