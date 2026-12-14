@@ -2,6 +2,16 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.19 - 2026-12-14
+
+### Changed
+
+- Bundle ISEE 0.4.15:
+  - `grep` and read-only `git` queries inside the repository no longer prompt;
+  - near-NEVER matching understands rewordings such as "turn off two-factor"
+    and requires the boundary's verb;
+  - `isee context-check` judges prohibitions per clause.
+
 ## 0.6.18 - 2026-12-13
 
 ### Fixed
