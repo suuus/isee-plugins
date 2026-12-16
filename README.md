@@ -86,6 +86,14 @@ The installer:
 While the CLIs are missing or broken, the ISEE hooks stay inactive and normal
 Copilot permission prompts apply.
 
+ISEE 0.4.16 adds optional decision-model suggestions and a separate persistent
+`--decision-review` gate. Both are off by default. The gate requires human
+review of a possible NEVER conflict or an unavailable model; it cannot approve
+actions or override deterministic prohibitions. Update every ISEE CLI used by
+your hooks as well as the plugin before enabling it. Model calls send scoped
+governance data to Copilot, and local hooks are not a security boundary. See
+the [opt-in setup, privacy and limitations](https://github.com/suuus/isee/blob/v0.4.16/docs/REGULAR_COPILOT.md#decision-model-shadow-mode).
+
 ADRP 0.3.0 adds optional
 [Federated Intent](https://github.com/suuus/adrp/blob/main/docs/FEDERATION.md),
 so decision records from several authorities resolve under one registry and

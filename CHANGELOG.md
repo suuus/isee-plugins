@@ -2,6 +2,18 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.20 - 2026-12-16
+
+### Changed
+
+- Bundle ISEE 0.4.16 with opt-in decision-model suggestions and a separate,
+  persistent human-review gate for possible NEVER conflicts or an unavailable
+  model. Deterministic prohibitions cannot be approved away.
+- Update the ISEE agent and planning skill to stop when decision review is
+  required. Update the pinned CLIs as well as the plugin; older ISEE CLIs do
+  not enforce the new gate.
+- Keep all other component versions and source pins unchanged.
+
 ## 0.6.19 - 2026-12-14
 
 ### Changed
