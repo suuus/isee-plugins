@@ -94,6 +94,13 @@ your hooks as well as the plugin before enabling it. Model calls send scoped
 governance data to Copilot, and local hooks are not a security boundary. See
 the [opt-in setup, privacy and limitations](https://github.com/suuus/isee/blob/v0.4.16/docs/REGULAR_COPILOT.md#decision-model-shadow-mode).
 
+ISEE 0.4.17 and ASRP 0.2.3 add an optional
+[consumer-verification contract](https://github.com/suuus/isee/blob/v0.4.17/docs/CONSUMER_VERIFICATION.md).
+Humans decide the rules and adequate verification; adopting systems enforce
+them. The suite links those obligations to Evidence. Its example controller is
+not mandatory infrastructure, and existing platform checks can fulfill the
+contract. Update the CLIs through `isee-setup` as well as updating the plugin.
+
 ADRP 0.3.0 adds optional
 [Federated Intent](https://github.com/suuus/adrp/blob/main/docs/FEDERATION.md),
 so decision records from several authorities resolve under one registry and

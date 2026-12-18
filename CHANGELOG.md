@@ -2,6 +2,15 @@
 
 All notable changes to ISEE Plugins are documented here.
 
+## 0.6.21 - 2026-12-18
+
+- Pin ISEE 0.4.17 and ASRP 0.2.3 for opt-in consumer-verification contracts,
+  policy lifecycle expiry, and synthetic consumer/guarded-mail references.
+- Clarify that humans own policy and verification adequacy, adopting systems
+  enforce it, and ISEE links obligations to Evidence. Example controllers are
+  not mandatory infrastructure; ordinary suite workflows stay unchanged.
+- Update the suite installer pins; a plugin update alone does not update CLIs.
+
 ## 0.6.20 - 2026-12-16
 
 ### Changed
